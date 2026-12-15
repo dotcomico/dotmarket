@@ -13,8 +13,11 @@
 ![LLM](https://img.shields.io/badge/LLM-Ollama%20%7C%20OpenAI-412991?logo=ollama&logoColor=white)
 
 <p align="center">
+  <a href="https://dotmarket-web-qac8.onrender.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-Open%20the%20app-0969da?style=for-the-badge" alt="Live demo: open the app" height="40"></a>
   <a href="docs/QUICK_START.md"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Quick%20Start-Run%20the%20full%20app-2ea44f?style=for-the-badge" alt="Quick Start: run the full app" height="40"></a>
 </p>
+
+<p align="center"><sub>Live demo runs on Render's free tier: the first load can take about a minute while it wakes up. Demo data resets on every restart, and the AI chat is turned off in the demo (run it locally with the Quick Start to try it).</sub></p>
 
 ---
 
