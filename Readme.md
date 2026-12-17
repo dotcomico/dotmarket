@@ -81,7 +81,7 @@
 <summary><b>📱 Responsive — view on mobile</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, three frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, and the cart with 4 items, a free-shipping progress bar and a $28.45 total; the AI chat button shows in each frame">
+  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, three frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, and the cart with 3 items, a free-shipping progress bar and a $12.96 total; the AI chat button shows in each frame">
 </p>
 </details>
 
