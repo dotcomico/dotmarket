@@ -24,7 +24,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="media/screenshots/hero-storefront.png" width="850" alt="Dotmarket storefront home page, logged in — search bar, cart badge showing 4 items, an “Everyday shopping, made simple” hero banner with a Shop now button, four feature tiles, twelve illustrated category tiles, the top of a photographed New arrivals row with inline quantity steppers on items already in the cart, and the round AI chat button in the bottom-right corner">
+  <img src="media/screenshots/hero-storefront.png" width="850" alt="Dotmarket storefront home page, logged in — search bar, an “Everyday shopping, made simple” hero banner with a Shop now button, four feature tiles, twelve illustrated category tiles, the top of a photographed New arrivals row with quick-add buttons, and the round AI chat button in the bottom-right corner">
   <br><sub><b>Storefront</b> — home page, logged in</sub>
 </p>
 
@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td width="50%">
-<img src="media/screenshots/products-browse.png" width="100%" alt="Electronics category page with a Home / Electronics breadcrumb, the category icon and title, a Shop by Category row of subcategories (Smart Devices, Audio, Cameras & Accessories) proving the category tree, and a row of photographed products from the Titan X Wireless Charging Stand at $45.00 to the VisionX VR Pro Headset at $499.00">
+<img src="media/screenshots/products-browse.png" width="100%" alt="Electronics category page with a Home / Electronics breadcrumb, the category icon and title, a Shop by Category row of subcategories (Smart Devices, Audio, Cameras & Accessories) proving the category tree, and a row of photographed products from the Horizon Smart Hub & Speaker at $129.00 to the VisionX VR Pro Headset at $499.00">
 <sub><b>Category browsing</b> — Electronics, with breadcrumb + subcategory tree</sub>
 </td>
 <td width="50%">
