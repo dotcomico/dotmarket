@@ -17,7 +17,7 @@
   <a href="docs/QUICK_START.md"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Quick%20Start-Run%20the%20full%20app-2ea44f?style=for-the-badge" alt="Quick Start: run the full app" height="40"></a>
 </p>
 
-<p align="center"><sub>Live demo runs on Render's free tier: the first load can take about a minute while it wakes up. Demo data resets on every restart, and the AI chat is turned off in the demo (run it locally with the Quick Start to try it).</sub></p>
+<p align="center"><sub>Live demo runs on Render's free tier: the first load can take about a minute while it wakes up. Demo data resets on every restart, and the AI chat is live in the demo too.</sub></p>
 
 ---
 
@@ -183,7 +183,7 @@ flowchart LR
 - Backend repo: https://github.com/dotcomico/dotmarket-server
 - MCP server repo: https://github.com/dotcomico/dotmarket-mcp-server
 - AI server repo: https://github.com/dotcomico/dotmarket-ai-server
-- Live demo: _coming soon_
+- Live demo: https://dotmarket-web-qac8.onrender.com
 
 ## 📄 License
 
