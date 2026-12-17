@@ -17,14 +17,14 @@
   <a href="docs/QUICK_START.md"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Quick%20Start-Run%20the%20full%20app-2ea44f?style=for-the-badge" alt="Quick Start: run the full app" height="40"></a>
 </p>
 
-<p align="center"><sub>Live demo runs on Render's free tier: the first load can take about a minute while it wakes up. Demo data resets on every restart, and the AI chat is turned off in the demo (run it locally with the Quick Start to try it).</sub></p>
+<p align="center"><sub>Live demo runs on Render's free tier: the first load can take about a minute while it wakes up. Demo data resets on every restart, and the AI chat is live in the demo too.</sub></p>
 
 ---
 
 ## 📸 Preview
 
 <p align="center">
-  <img src="media/screenshots/hero-storefront.png" width="850" alt="Dotmarket storefront home page, logged in — search bar, cart badge showing 4 items, an “Everyday shopping, made simple” hero banner with a Shop now button, four feature tiles, twelve illustrated category tiles, the top of a photographed New arrivals row with inline quantity steppers on items already in the cart, and the round AI chat button in the bottom-right corner">
+  <img src="media/screenshots/hero-storefront.png" width="850" alt="Dotmarket storefront home page, logged in — search bar, an “Everyday shopping, made simple” hero banner with a Shop now button, four feature tiles, twelve illustrated category tiles, the top of a photographed New arrivals row with quick-add buttons, and the round AI chat button in the bottom-right corner">
   <br><sub><b>Storefront</b> — home page, logged in</sub>
 </p>
 
@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td width="50%">
-<img src="media/screenshots/products-browse.png" width="100%" alt="Electronics category page with a Home / Electronics breadcrumb, the category icon and title, a Shop by Category row of subcategories (Smart Devices, Audio, Cameras & Accessories) proving the category tree, and a row of photographed products from the Titan X Wireless Charging Stand at $45.00 to the VisionX VR Pro Headset at $499.00">
+<img src="media/screenshots/products-browse.png" width="100%" alt="Electronics category page with a Home / Electronics breadcrumb, the category icon and title, a Shop by Category row of subcategories (Smart Devices, Audio, Cameras & Accessories) proving the category tree, and a row of photographed products from the Horizon Smart Hub & Speaker at $129.00 to the VisionX VR Pro Headset at $499.00">
 <sub><b>Category browsing</b> — Electronics, with breadcrumb + subcategory tree</sub>
 </td>
 <td width="50%">
@@ -81,7 +81,7 @@
 <summary><b>📱 Responsive — view on mobile</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, three frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, and the cart with 4 items, a free-shipping progress bar and a $28.45 total; the AI chat button shows in each frame">
+  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, three frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, and the cart with 3 items, a free-shipping progress bar and a $12.96 total; the AI chat button shows in each frame">
 </p>
 </details>
 
@@ -98,7 +98,7 @@ Dotmarket simulates a real supermarket's online storefront alongside the interna
 ## ✨ Key Features
 
 **Customer**
-- Browse & search products across a full category tree
+- Browse & search products across a full category tree with illustrated category icons
 - 🔄 **360° product viewer** — a Photo/360° switch on the product page plays a real spin GIF (49 of the 108 seeded products ship one)
 - Cart & checkout flow
 - Order history & profile management
@@ -183,7 +183,7 @@ flowchart LR
 - Backend repo: https://github.com/dotcomico/dotmarket-server
 - MCP server repo: https://github.com/dotcomico/dotmarket-mcp-server
 - AI server repo: https://github.com/dotcomico/dotmarket-ai-server
-- Live demo: _coming soon_
+- Live demo: https://dotmarket-web-qac8.onrender.com
 
 ## 📄 License
 
