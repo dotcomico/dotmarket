@@ -98,7 +98,7 @@ Dotmarket simulates a real supermarket's online storefront alongside the interna
 ## ✨ Key Features
 
 **Customer**
-- Browse & search products across a full category tree
+- Browse & search products across a full category tree with illustrated category icons
 - 🔄 **360° product viewer** — a Photo/360° switch on the product page plays a real spin GIF (49 of the 108 seeded products ship one)
 - Cart & checkout flow
 - Order history & profile management
