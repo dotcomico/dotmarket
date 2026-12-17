@@ -31,15 +31,15 @@
 **🤖 Ask the AI shopping assistant — answers come from the live catalog, not the model's memory:**
 
 <p align="center">
-  <img src="media/screenshots/ai-chat.gif" width="720" alt="Animated walkthrough: opening the AI Chat panel from the floating button on the storefront, typing “Any cookies under $5?” and getting Classic Chocolate Chip Cookies at $4.49 (90 in stock) and Oatmeal Raisin Cookies at $4.29 (75 available), then asking “Which one is cheaper?” and getting Oatmeal Raisin Cookies at $4.29, answered from the earlier conversation">
-  <br><sub><b>AI chat assistant</b> — answers from the live catalog: an LLM calls MCP tools that read the real backend, and follow-ups use the conversation so far</sub>
+  <img src="media/screenshots/ai-chat.gif" width="720" alt="Animated walkthrough: in the AI Chat panel on the storefront, the shopper types “any cookies under $5?” and gets a short reply naming Classic Chocolate Chip Cookies at $4.49 and Oatmeal Raisin Cookies at $4.29, with a product card for each; adding one from its card to the cart turns the cart badge to 1">
+  <br><sub><b>AI chat assistant</b> — answers from the live catalog: a short reply plus product cards you can open or add to the cart</sub>
 </p>
 
 <details>
-<summary><b>🔍 Full-resolution still — a stock and price question</b></summary>
+<summary><b>🔍 Full-resolution still — product cards in the chat</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “Is the Pulse Pro Fitness Smartwatch in stock, and how much is it?” and the assistant replies that it is in stock, with 30 units, priced at $199.00">
+  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “show me fruits”, the assistant gives a short reply, and product cards for Apple at $2.99 and Banana at $1.49 appear under it with a quick-add button">
 </p>
 </details>
 
