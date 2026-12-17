@@ -104,8 +104,9 @@ Dotmarket simulates a real supermarket's online storefront alongside the interna
 - Order history & profile management
 
 **AI Shopping Assistant** (optional service)
-- 💬 Chat widget on every storefront page — ask about products, prices, stock, and categories in plain language
+- 💬 Chat widget on every storefront page, phones included — ask about products, prices, stock, and categories in plain language
 - **Grounded answers** — the LLM looks up the live catalog through MCP tool calls instead of guessing, so names, prices, and stock match the store
+- **Short replies with product cards** — the assistant answers in a sentence or two and shows the products it means as cards you can open or add to the cart
 - **Multi-turn** — follow-ups like "is that one in stock?" resolve against the earlier conversation
 - **Runs locally or in the cloud** — a local Ollama model (`qwen2.5:7b`, shipped in Docker Compose) or the OpenAI API, switched by configuration only
 - Read-only by design — it answers questions but can't place orders or see accounts
