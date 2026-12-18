@@ -31,15 +31,15 @@
 **🤖 Ask the AI shopping assistant — answers come from the live catalog, not the model's memory:**
 
 <p align="center">
-  <img src="media/screenshots/ai-chat.gif" width="720" alt="Animated walkthrough: opening the AI Chat panel from the floating button on the storefront, typing “Any cookies under $5?” and getting Classic Chocolate Chip Cookies at $4.49 (90 in stock) and Oatmeal Raisin Cookies at $4.29 (75 available), then asking “Which one is cheaper?” and getting Oatmeal Raisin Cookies at $4.29, answered from the earlier conversation">
-  <br><sub><b>AI chat assistant</b> — answers from the live catalog: an LLM calls MCP tools that read the real backend, and follow-ups use the conversation so far</sub>
+  <img src="media/screenshots/ai-chat.gif" width="720" alt="Animated walkthrough: in the AI Chat panel on the storefront, the shopper types “any cookies under $5?” and gets a short reply naming Classic Chocolate Chip Cookies at $4.49 and Oatmeal Raisin Cookies at $4.29, with a product card for each; adding one from its card to the cart turns the cart badge to 1">
+  <br><sub><b>AI chat assistant</b> — answers from the live catalog: a short reply plus product cards you can open or add to the cart</sub>
 </p>
 
 <details>
-<summary><b>🔍 Full-resolution still — a stock and price question</b></summary>
+<summary><b>🔍 Full-resolution still — product cards in the chat</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “Is the Pulse Pro Fitness Smartwatch in stock, and how much is it?” and the assistant replies that it is in stock, with 30 units, priced at $199.00">
+  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “show me fruits”, the assistant gives a short reply naming apples, bananas, roasted almonds and dried mango slices, and product cards appear under it: Apple at $2.99 with its quick-add button, and Banana at $1.49 partly visible beside it">
 </p>
 </details>
 
@@ -81,7 +81,7 @@
 <summary><b>📱 Responsive — view on mobile</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, three frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, and the cart with 3 items, a free-shipping progress bar and a $12.96 total; the AI chat button shows in each frame">
+  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, four frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, the cart with 3 items, a free-shipping progress bar and a $12.96 total, and the AI Chat panel open over the home page, answering “any cookies under $5?” with a short reply and two cookie product cards; the AI chat button shows in the first three frames and turns into a close button while the panel is open">
 </p>
 </details>
 
@@ -104,8 +104,9 @@ Dotmarket simulates a real supermarket's online storefront alongside the interna
 - Order history & profile management
 
 **AI Shopping Assistant** (optional service)
-- 💬 Chat widget on every storefront page — ask about products, prices, stock, and categories in plain language
+- 💬 Chat widget on every storefront page, phones included — ask about products, prices, stock, and categories in plain language
 - **Grounded answers** — the LLM looks up the live catalog through MCP tool calls instead of guessing, so names, prices, and stock match the store
+- **Short replies with product cards** — the assistant answers in a sentence or two and shows the products it means as cards you can open or add to the cart
 - **Multi-turn** — follow-ups like "is that one in stock?" resolve against the earlier conversation
 - **Runs locally or in the cloud** — a local Ollama model (`qwen2.5:7b`, shipped in Docker Compose) or the OpenAI API, switched by configuration only
 - Read-only by design — it answers questions but can't place orders or see accounts
