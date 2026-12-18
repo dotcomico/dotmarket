@@ -39,7 +39,7 @@
 <summary><b>🔍 Full-resolution still — product cards in the chat</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “show me fruits”, the assistant gives a short reply, and product cards for Apple at $2.99 and Banana at $1.49 appear under it with a quick-add button">
+  <img src="media/screenshots/ai-chat-panel.png" width="850" alt="Desktop storefront home page with the AI Chat panel open in the bottom-right corner: the shopper asks “show me fruits”, the assistant gives a short reply naming apples, bananas, roasted almonds and dried mango slices, and product cards appear under it: Apple at $2.99 with its quick-add button, and Banana at $1.49 partly visible beside it">
 </p>
 </details>
 
@@ -81,7 +81,7 @@
 <summary><b>📱 Responsive — view on mobile</b></summary>
 <br>
 <p align="center">
-  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, four frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, the cart with 3 items, a free-shipping progress bar and a $12.96 total, and the AI Chat panel open over the home page, answering “any cookies under $5?” with a short reply and two cookie product cards; the AI chat button shows in each frame">
+  <img src="media/screenshots/responsive-strip.png" width="850" alt="Dotmarket on a phone-width screen, four frames: the storefront home with its hero banner and feature tiles, the Horizon Smart Hub & Speaker product page at $129.00 with the Photo/360° toggle, the cart with 3 items, a free-shipping progress bar and a $12.96 total, and the AI Chat panel open over the home page, answering “any cookies under $5?” with a short reply and two cookie product cards; the AI chat button shows in the first three frames and turns into a close button while the panel is open">
 </p>
 </details>
 
