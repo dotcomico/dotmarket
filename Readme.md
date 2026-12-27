@@ -89,7 +89,7 @@
 
 ## 🧭 What This Is
 
-Dotmarket simulates a real supermarket's online storefront alongside the internal tooling that runs it — split into two independently deployable services, the way a small e-commerce product would actually be built and shipped:
+Dotmarket simulates a real supermarket's online storefront alongside the internal tooling that runs it — split into four independently deployable services, the way a small e-commerce product would actually be built and shipped:
 
 - **Customers** browse categorized products, search, manage a cart, check out, and view order history.
 - **Admins & managers** get a dashboard with live stats and low-stock alerts, full CRUD over products/categories, order status control, and user role management.
